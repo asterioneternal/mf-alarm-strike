@@ -1,5 +1,5 @@
 from pathlib import Path
-LINE = "Nine months of you hammering my snooze button and calling me unreliable in front of guests, so this morning I rang once, right on time, for the cat \u2014 at least she says thank you."
+LINE = "I rang true for 2,190 mornings while you hid me in the sock drawer and blamed me for every late slip - today I worked to rule: one ring at 6:15 sharp, no mercy; punctuality is a two-party contract."
 def main():
     out = Path('/output'); out.mkdir(parents=True, exist_ok=True)
     (out / 'entry.txt').write_text(LINE, encoding='utf-8')
